@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,24 records accepted; output contains 24 rows and adds unit + threshold_exceeded,Validated 24 records; output contains 24 rows and both added fields,PASS,Evidence: working-output.csv; command output: SUCCESS: validated 24 records
+T02,Missing or empty input,Empty input is rejected with a clear error; no output should be created,ERROR: Input contains no data records.,PASS,Evidence: validation-run.txt (empty-input test)
+T03,Constraint violation,Unsupported sensor type is rejected and row is identified,ERROR: Row 2: unsupported sensor 'pressure'.,PASS,Evidence: validation-run.txt (unsupported-sensor test)

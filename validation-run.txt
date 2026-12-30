@@ -1,0 +1,12 @@
+SWYNEX TASK 1 - VALIDATION RUN
+Test T01: Normal input
+Observed: 24 records accepted; output has 24 rows.
+Result: PASS
+
+Test T02: Missing or empty input
+Observed: Input contains no data records.
+Result: PASS (expected rejection observed)
+
+Test T03: Constraint violation
+Observed: Row 2: unsupported sensor 'pressure'.
+Result: PASS (expected rejection observed)

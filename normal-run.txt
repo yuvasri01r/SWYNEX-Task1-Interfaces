@@ -1,0 +1,8 @@
+Normal input run:
+SUCCESS: validated 24 records; wrote working-output.csv
+
+Output columns: sample_id, timestamp, sensor, value, threshold, status, unit, threshold_exceeded
+Rows: 24
+Sensor types: current, temperature, voltage
+Assumed units used: A, V, °C
+Threshold exceeded count: 13
